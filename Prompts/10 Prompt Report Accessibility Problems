@@ -1,0 +1,3 @@
+Review the public menu and contact pages for accessibility problems.
+
+Use the repository instructions and any accessibility checklist available in the project. Remain read-only. Inspect the relevant Vue components. Run the narrowest useful validation command if it exists and report findings using your reported format.

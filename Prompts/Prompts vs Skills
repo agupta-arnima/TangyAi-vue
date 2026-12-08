@@ -1,6 +1,7 @@
 Instructions: Guidelines and Rules
-Prompts: Small and text based instructions.
+Prompts: Small and text based instructions/Short reusable task.
 Skills: Larger, Customised specialised workflows.
 Prompt does not have access to Scripts, Templates, Reference meterials.
-Skills - End to end
-Agents - Role, behaviour, tools
+
+Agents - Role, behaviour and tools
+Skills - workflow and resources (checklist, report template and validation script)
