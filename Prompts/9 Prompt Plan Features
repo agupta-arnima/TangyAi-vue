@@ -1,0 +1,4 @@
+I want to implement 2 new prompts.
+plan-feature.prompt.md - plan a new feature before implementation.
+implement-feature.prompt.md - implement a new feature from approved requirments.
+you can use @file:fix-bug.prompt.md as an example.
