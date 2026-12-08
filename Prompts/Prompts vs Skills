@@ -3,5 +3,5 @@ Prompts: Small and text based instructions/Short reusable task.
 Skills: Larger, Customised specialised workflows.
 Prompt does not have access to Scripts, Templates, Reference meterials.
 
-Agents - Role, behaviour and tools
-Skills - workflow and resources (checklist, report template and validation script)
+Agents - Role, Behaviour, Boundaries and Tools
+Skills - Workflow and Resources (checklist, report template and validation script)
